@@ -1,0 +1,29 @@
+{
+  "id": "cuentacuentos-jungla-sarah-wade-2026",
+  "titulo": "Cuentacuentos: La jungla de Sarah Wade",
+  "familia": "cuentacuentos",
+  "etiquetas": [
+    "niños"
+  ],
+  "quien": "Miss Cami",
+  "descripcion": "Narración para niños en el auditorio Antonio Cisneros de la Feria del Libro Ricardo Palma (ingreso libre a la feria).",
+  "desde": "2026-12-06",
+  "hasta": "2026-12-06",
+  "funciones": [
+    "2026-12-06T17:00"
+  ],
+  "lugar": "feria-ricardo-palma",
+  "gratis": true,
+  "publico": "ninos",
+  "fuentes": [
+    {
+      "url": "https://elperuano.pe/noticia/310087-feria-ricardo-palma-ofrece-actividades-infantiles-durante-diciembre",
+      "medio": "El Peruano",
+      "publicado": null,
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa"
+}

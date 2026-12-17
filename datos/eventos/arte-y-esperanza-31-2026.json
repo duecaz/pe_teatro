@@ -1,0 +1,29 @@
+{
+  "id": "arte-y-esperanza-31-2026",
+  "titulo": "Arte y Esperanza · 31.ª edición",
+  "familia": "artes",
+  "etiquetas": [
+    "exposición-venta",
+    "pintura"
+  ],
+  "descripcion": "Exposición-venta dedicada al legado de Hubert Lanssiers. Inauguración el 14 de diciembre a las 19:00; luego de 10:00 a 19:00, excepto feriados.",
+  "desde": "2026-12-14",
+  "hasta": "2027-01-10",
+  "funciones": [
+    "2026-12-14T19:00"
+  ],
+  "horario": "10:00–19:00, excepto feriados",
+  "lugar": "icpna-miraflores",
+  "fuentes": [
+    {
+      "url": "https://elperuano.pe/noticia/310259-arte-y-esperanza-celebra-su-31a-edicion-con-homenaje-a-hubert-lanssiers",
+      "medio": "El Peruano",
+      "publicado": "2026-12-03",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa",
+  "exposicion": true
+}

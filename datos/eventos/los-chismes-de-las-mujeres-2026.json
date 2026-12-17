@@ -1,0 +1,45 @@
+{
+  "id": "los-chismes-de-las-mujeres-2026",
+  "titulo": "Los chismes de las mujeres",
+  "familia": "teatro",
+  "etiquetas": [
+    "teatro clásico",
+    "comedia"
+  ],
+  "quien": "Alumbra Producciones",
+  "descripcion": "La comedia de Carlo Goldoni, por los cinco años de Alumbra Producciones.",
+  "autor_obra": "Carlo Goldoni",
+  "direccion_artistica": "Martín Velásquez Marvelat",
+  "elenco": [
+    "Pau Simons",
+    "Angie Orihuela",
+    "Marcelo Prado",
+    "Hugo Menéndez",
+    "Violeta Dueñas",
+    "José Leonardo",
+    "Sophia García",
+    "Yaneth Gutiérrez",
+    "Walter Gil",
+    "Petronik",
+    "Carlos Thornton",
+    "Katherina Sánchez"
+  ],
+  "desde": "2026-12-06",
+  "hasta": "2026-12-13",
+  "funciones": [
+    "2026-12-06T20:00",
+    "2026-12-13T20:00"
+  ],
+  "lugar": "teatro-barranco",
+  "fuentes": [
+    {
+      "url": "https://elperuano.pe/noticia/310257-los-chismes-de-las-mujeres-vuelve-al-teatro-barranco",
+      "medio": "El Peruano",
+      "publicado": "2026-12-03",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa"
+}

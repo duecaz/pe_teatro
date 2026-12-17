@@ -1,0 +1,35 @@
+{
+  "id": "antologia-roxana-crisologo-2026",
+  "titulo": "Presentación de la antología poética de Roxana Crisólogo",
+  "familia": "palabra",
+  "etiquetas": [
+    "poesía",
+    "presentación de libro"
+  ],
+  "quien": "Roxana Crisólogo",
+  "descripcion": "Con Valeria Román Marroquín, Jorge Frisancho, Teresa Cabrera y la autora, en el Auditorio Pilar Dughi de la 47.ª Feria del Libro Ricardo Palma.",
+  "elenco": [
+    "Roxana Crisólogo",
+    "Valeria Román Marroquín",
+    "Jorge Frisancho",
+    "Teresa Cabrera"
+  ],
+  "desde": "2026-12-07",
+  "hasta": "2026-12-07",
+  "funciones": [
+    "2026-12-07T19:00"
+  ],
+  "lugar": "feria-ricardo-palma",
+  "gratis": true,
+  "fuentes": [
+    {
+      "url": "https://elperuano.pe/noticia/310387-antologia-de-poesia-de-roxana-crisologo",
+      "medio": "El Peruano",
+      "publicado": null,
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa"
+}

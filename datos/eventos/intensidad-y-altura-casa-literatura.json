@@ -1,0 +1,25 @@
+{
+  "id": "intensidad-y-altura-casa-literatura",
+  "titulo": "Intensidad y altura de la literatura peruana",
+  "familia": "palabra",
+  "etiquetas": [
+    "exposición permanente",
+    "literatura"
+  ],
+  "descripcion": "La exposición permanente de la Casa de la Literatura Peruana: un recorrido por la literatura del país. Horario según su agenda de agosto de 2026.",
+  "permanente": true,
+  "horario": "10:00–19:00",
+  "lugar": "casa-literatura",
+  "fuentes": [
+    {
+      "url": "https://www.casadelaliteratura.gob.pe/wp-content/uploads/2026/08/Agenda_Agosto-2026_DIGITAL-2.pdf",
+      "medio": "Casa de la Literatura (agenda de agosto 2026)",
+      "publicado": "2026-08-01",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa",
+  "exposicion": true
+}

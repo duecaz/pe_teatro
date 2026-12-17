@@ -1,0 +1,32 @@
+{
+  "id": "hohoho-sinfonico-2026",
+  "titulo": "Hohoho Sinfónico",
+  "familia": "musica",
+  "etiquetas": [
+    "sinfónico",
+    "navidad"
+  ],
+  "descripcion": "Espectáculo musical navideño con orquesta. Descuento de 20 % para inscritos en el Conadis.",
+  "desde": "2026-12-17",
+  "hasta": "2026-12-19",
+  "funciones": [
+    "2026-12-17T20:00",
+    "2026-12-18T20:00",
+    "2026-12-19T18:00"
+  ],
+  "lugar": "gran-teatro-nacional",
+  "publico": "familiar",
+  "entradas_url": "https://www.joinnus.com/",
+  "entradas_texto": "Joinnus",
+  "fuentes": [
+    {
+      "url": "https://elcomercio.pe/wuf/wuf-guia-de-diciembre-los-eventos-mas-importantes-para-disfrutar-este-fin-de-ano-en-lima-noticia/",
+      "medio": "El Comercio",
+      "publicado": "2026-11-25",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa"
+}

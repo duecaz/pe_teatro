@@ -1,0 +1,73 @@
+{
+  "teatro-municipal-lima": {
+    "nombre": "Teatro Municipal de Lima",
+    "direccion": "Jr. Ica 377",
+    "distrito": "Cercado de Lima",
+    "tipo": "teatro",
+    "web": null
+  },
+  "gran-teatro-nacional": {
+    "nombre": "Gran Teatro Nacional",
+    "direccion": "Av. Javier Prado Este 2225",
+    "distrito": "San Borja",
+    "tipo": "teatro",
+    "como_llegar": "Estación La Cultura de la Línea 1 del Metro",
+    "web": null
+  },
+  "icpna-miraflores": {
+    "nombre": "ICPNA Miraflores · Espacio Venancio Shinki",
+    "direccion": null,
+    "distrito": "Miraflores",
+    "tipo": "centro cultural",
+    "web": null
+  },
+  "mali": {
+    "nombre": "MALI · Museo de Arte de Lima",
+    "direccion": "Parque de la Exposición",
+    "distrito": "Cercado de Lima",
+    "tipo": "museo",
+    "web": null
+  },
+  "teatro-britanico": {
+    "nombre": "Teatro Británico",
+    "direccion": "Calle Bellavista 527",
+    "distrito": "Miraflores",
+    "tipo": "teatro",
+    "web": null
+  },
+  "teatro-nos-pucp": {
+    "nombre": "Teatro NOS PUCP",
+    "direccion": null,
+    "distrito": "San Isidro",
+    "tipo": "teatro",
+    "web": null
+  },
+  "teatro-barranco": {
+    "nombre": "Teatro Barranco",
+    "direccion": "Av. Grau 701",
+    "distrito": "Barranco",
+    "tipo": "teatro",
+    "web": null
+  },
+  "teatro-ricardo-blume": {
+    "nombre": "Teatro Ricardo Blume",
+    "direccion": "Jr. Huiracocha 2160",
+    "distrito": "Jesús María",
+    "tipo": "teatro",
+    "web": null
+  },
+  "feria-ricardo-palma": {
+    "nombre": "Feria del Libro Ricardo Palma · Parque Kennedy",
+    "direccion": "Parque John F. Kennedy",
+    "distrito": "Miraflores",
+    "tipo": "feria",
+    "web": null
+  },
+  "casa-literatura": {
+    "nombre": "Casa de la Literatura Peruana",
+    "direccion": null,
+    "distrito": "Cercado de Lima",
+    "tipo": "centro cultural",
+    "web": "https://www.casadelaliteratura.gob.pe/"
+  }
+}

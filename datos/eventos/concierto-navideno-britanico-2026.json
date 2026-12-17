@@ -1,0 +1,32 @@
+{
+  "id": "concierto-navideno-britanico-2026",
+  "titulo": "Concierto navideño del Británico",
+  "familia": "musica",
+  "etiquetas": [
+    "coro",
+    "orquesta",
+    "navidad"
+  ],
+  "quien": "Coro y Orquesta Sinfónica del Británico",
+  "descripcion": "Unos cien músicos y coreutas con villancicos y canciones de la temporada. Entradas en la puerta desde las 19:00; aforo limitado.",
+  "direccion_artistica": "Orquesta: Erick Mio Challe · Coro: Renzo Carranza",
+  "desde": "2026-12-10",
+  "hasta": "2026-12-10",
+  "funciones": [
+    "2026-12-10T20:00"
+  ],
+  "lugar": "teatro-britanico",
+  "gratis": true,
+  "publico": "familiar",
+  "fuentes": [
+    {
+      "url": "https://elperuano.pe/noticia/310520-coro-y-orquesta-sinfonica-del-britanico-ofreceran-concierto-navideno-gratuito",
+      "medio": "El Peruano",
+      "publicado": "2026-12-07",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa"
+}

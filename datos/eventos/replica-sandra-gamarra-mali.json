@@ -1,0 +1,33 @@
+{
+  "id": "replica-sandra-gamarra-mali",
+  "titulo": "Réplica · Sandra Gamarra Heshiki",
+  "familia": "artes",
+  "etiquetas": [
+    "retrospectiva",
+    "pintura"
+  ],
+  "quien": "Sandra Gamarra Heshiki",
+  "descripcion": "Primera retrospectiva de la artista en el MALI: 72 obras desde 1997, organizada con el MASP de São Paulo. Curaduría en Lima: Florencia Portocarrero.",
+  "direccion_artistica": "Curaduría: Florencia Portocarrero",
+  "lugar": "mali",
+  "estado": "por_confirmar",
+  "nota_fechas": "Abierta a fines de 2026; fecha de cierre por confirmar.",
+  "fuentes": [
+    {
+      "url": "https://peru21.pe/cultura/sandra-gamarra-heshiki-ser-artista-fue-permitirme-dudar/",
+      "medio": "Perú21",
+      "publicado": "2026-12-09",
+      "visto": "2026-12-17"
+    },
+    {
+      "url": "https://caretas.pe/edicion_2762/un-acontecimiento-mayor/",
+      "medio": "Caretas",
+      "publicado": null,
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa",
+  "exposicion": true
+}

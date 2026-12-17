@@ -1,0 +1,32 @@
+{
+  "id": "invencible-verano-liliana-2027",
+  "titulo": "El invencible verano de Liliana",
+  "familia": "teatro",
+  "etiquetas": [
+    "adaptación literaria",
+    "unipersonal"
+  ],
+  "quien": "Cecilia Suárez",
+  "descripcion": "Adaptación del libro de Cristina Rivera Garza. Cuatro funciones en Lima.",
+  "autor_obra": "Cristina Rivera Garza (adaptación de Amaranta Osorio)",
+  "direccion_artistica": "Juan Carlos Fisher",
+  "elenco": [
+    "Cecilia Suárez"
+  ],
+  "desde": "2027-01-28",
+  "hasta": "2027-01-31",
+  "lugar": "teatro-nos-pucp",
+  "entradas_url": "https://teleticket.com.pe/",
+  "entradas_texto": "Teleticket",
+  "fuentes": [
+    {
+      "url": "https://diariocorreo.pe/cultura/cecilia-suarez-llega-a-lima-con-el-invencible-verano-de-liliana-en-enero-de-2027-noticia/",
+      "medio": "Correo",
+      "publicado": "2026-09-23",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "donacion-cisneros-mali-2026",
+  "titulo": "Donación Patricia Phelps de Cisneros. Obras para el MALI",
+  "familia": "artes",
+  "etiquetas": [
+    "arte contemporáneo",
+    "colección"
+  ],
+  "descripcion": "Obras donadas al museo por la Colección Patricia Phelps de Cisneros, en la Sala Temporal 2 y las salas 20 y 26 de MALI Colecciones.",
+  "elenco": [
+    "Elena Damiani",
+    "David Zink Yi",
+    "Laura Anderson Barbata",
+    "Adrián Balseca",
+    "Donna Conlon",
+    "Jonathan Harker",
+    "Ana Roldán",
+    "Oswaldo Terreros",
+    "José Gil de Castro"
+  ],
+  "desde": "2026-08-25",
+  "hasta": "2026-12-31",
+  "lugar": "mali",
+  "fuentes": [
+    {
+      "url": "https://diariocorreo.pe/cultura/mali-presenta-obras-donadas-por-patricia-phelps-de-cisneros-hasta-diciembre-noticia/",
+      "medio": "Correo",
+      "publicado": "2026-09-17",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa",
+  "exposicion": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "cascanueces-ballet-municipal-2026",
+  "titulo": "Cascanueces",
+  "familia": "danza",
+  "etiquetas": [
+    "ballet",
+    "navidad",
+    "orquesta en vivo"
+  ],
+  "quien": "Ballet Municipal de Lima",
+  "descripcion": "Nueva temporada navideña del Ballet Municipal de Lima: 20 funciones. Seis de ellas con la Orquesta Sinfónica del Teatro Municipal de Lima y el Coro Música para Crecer en vivo (son las que se listan abajo; el horario de las demás está por confirmar).",
+  "desde": "2026-12-04",
+  "hasta": "2026-12-27",
+  "funciones": [
+    "2026-12-12T18:00",
+    "2026-12-13T18:00",
+    "2026-12-18T19:30",
+    "2026-12-19T18:00",
+    "2026-12-23T19:30",
+    "2026-12-25T18:00"
+  ],
+  "lugar": "teatro-municipal-lima",
+  "precio_min": 20,
+  "publico": "familiar",
+  "entradas_url": "https://teleticket.com.pe/",
+  "entradas_texto": "Teleticket o boletería del teatro",
+  "fuentes": [
+    {
+      "url": "https://caretas.pe/cultura/cascanueces-en-lima-2026-fechas-entradas-y-horarios-del-ballet-navideno-en-el-teatro-municipal-ballet-municipal-de-lima/",
+      "medio": "Caretas",
+      "publicado": "2026-10-30",
+      "visto": "2026-12-17"
+    }
+  ],
+  "descubierto": "2026-12-17",
+  "verificado": "2026-12-17",
+  "confianza": "prensa",
+  "funciones_parciales": true
+}
