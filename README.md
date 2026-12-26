@@ -3,7 +3,7 @@
 Teatro, poesía, cuentacuentos, danza, música, artes visuales y cine en Lima, en un solo programa y con el enlace a
 cada fuente. El plan completo (qué es, reglas, fases) está en [`PROMPT.md`](PROMPT.md).
 
-- **Carpeta:** `D:\claude\WEBteatro` · **Repo:** `duecaz/pe_teatro` (privado)
+- **Carpeta:** `D:\claude\WEBteatro` · **Repo:** `duecaz/pe_teatro` (público desde el 26/12/2026: sin claves ni secretos)
 - **En línea (provisional):** https://dos.pe/teatro/ — lo publica el `pages.yml` de `duecaz/pe_apps`, que trae este
   repo y lo arma en `dist/teatro` (ver «Publicar»). Modo privado: `noindex` y el `robots.txt` de dos.pe bloquea todo.
 - **Nombre provisional:** «Lima Cultural» (constante `NOMBRE` en `armar.py`).
@@ -42,7 +42,11 @@ pruebas/                python -m unittest discover -s pruebas
 
 ## Publicar
 
-Ver la sección del mismo nombre cuando esté definida la forma (pendiente: cómo baja `pe_apps` este repo).
+1. `git push` aquí (a `main`).
+2. `gh workflow run pages.yml -R duecaz/pe_apps`: el `pages.yml` de `pe_apps` (runner del NUC, sin git) baja el
+   `.tar.gz` de `main` de este repo, corre `armar.py dist/teatro --base /teatro/` y publica todo dos.pe. También se
+   publica solo cada vez que alguien sube algo a `pe_apps`.
+3. Comprobar: `curl -s -o /dev/null -w '%{http_code}' https://dos.pe/teatro/` → 200.
 
 ## Fases
 
