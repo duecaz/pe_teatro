@@ -7,7 +7,7 @@
     "unipersonal"
   ],
   "quien": "Cecilia Suárez",
-  "descripcion": "Adaptación del libro de Cristina Rivera Garza. Cuatro funciones en Lima.",
+  "descripcion": "Adaptación del libro de Cristina Rivera Garza. Cuatro funciones en Lima. Sólo mayores de 18 años.",
   "autor_obra": "Cristina Rivera Garza (adaptación de Amaranta Osorio)",
   "direccion_artistica": "Juan Carlos Fisher",
   "elenco": [
@@ -16,9 +16,15 @@
   "desde": "2027-01-28",
   "hasta": "2027-01-31",
   "lugar": "teatro-nos-pucp",
-  "entradas_url": "https://teleticket.com.pe/",
+  "entradas_url": "https://compra.teleticket.com.pe/el-invencible-verano-de-liliana",
   "entradas_texto": "Teleticket",
   "fuentes": [
+    {
+      "url": "https://compra.teleticket.com.pe/el-invencible-verano-de-liliana",
+      "medio": "Teleticket",
+      "publicado": null,
+      "visto": "2026-12-26"
+    },
     {
       "url": "https://diariocorreo.pe/cultura/cecilia-suarez-llega-a-lima-con-el-invencible-verano-de-liliana-en-enero-de-2027-noticia/",
       "medio": "Correo",
@@ -27,6 +33,9 @@
     }
   ],
   "descubierto": "2026-12-17",
-  "verificado": "2026-12-17",
-  "confianza": "prensa"
+  "verificado": "2026-12-26",
+  "confianza": "prensa",
+  "precio_min": 52,
+  "precio_max": 364,
+  "publico": "adultos"
 }

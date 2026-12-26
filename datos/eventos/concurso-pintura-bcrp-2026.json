@@ -1,0 +1,34 @@
+{
+  "id": "concurso-pintura-bcrp-2026",
+  "titulo": "XVII Concurso Nacional de Pintura del BCRP",
+  "familia": "artes",
+  "etiquetas": [
+    "pintura"
+  ],
+  "descripcion": "Las obras ganadoras y finalistas del concurso de pintura del Banco Central de Reserva.",
+  "elenco": [
+    "Brus Rubio Churay",
+    "Violeta Quispe Yupari",
+    "Gonzalo García Callegari",
+    "Marinia Wamani",
+    "Piero Quijano",
+    "Diana Riesco-Lind"
+  ],
+  "desde": "2026-12-04",
+  "hasta": "2027-04-02",
+  "horario": "Martes a domingo, 9:00–17:00",
+  "exposicion": true,
+  "gratis": true,
+  "lugar": "mucen",
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/xvii-concurso-nacional-de-pintura-del-bcrp-2026",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "dislocacion-garcia-belmont-2026",
+  "titulo": "Dislocación: disposición",
+  "familia": "artes",
+  "etiquetas": [
+    "arte digital"
+  ],
+  "quien": "Cristóbal García Belmont",
+  "descripcion": "Individual de Cristóbal García Belmont, parte del festival MAC Digital.",
+  "desde": "2026-11-21",
+  "hasta": "2027-02-06",
+  "horario": "Lunes a viernes 9:00–19:00; sábado 11:00–19:00",
+  "exposicion": true,
+  "gratis": true,
+  "lugar": "galeria-livia-benavides",
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/dislocacion-disposicion-de-cristobal-garcia-belmont-mac-digital",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

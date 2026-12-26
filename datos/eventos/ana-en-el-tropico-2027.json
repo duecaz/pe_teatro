@@ -1,0 +1,39 @@
+{
+  "id": "ana-en-el-tropico-2027",
+  "titulo": "Ana en el trópico",
+  "familia": "teatro",
+  "etiquetas": [
+    "dramaturgia contemporánea",
+    "adaptación literaria"
+  ],
+  "descripcion": "Un lector en una fábrica de tabacos de inmigrantes cubanos, alrededor de Ana Karenina de Tolstói.",
+  "direccion_artistica": "Alberto Ísola",
+  "elenco": [
+    "Montserrat Brugué",
+    "Mario Velásquez",
+    "Cindy Díaz",
+    "Juan Carlos Pastor",
+    "Daniela Trucíos",
+    "Roberto Ruiz",
+    "Sebastian Stimman"
+  ],
+  "desde": "2027-01-12",
+  "hasta": "2027-03-21",
+  "horario": "Miércoles a sábado 20:00; domingo 19:00",
+  "lugar": "teatro-la-plaza",
+  "precio_min": 28,
+  "precio_max": 65,
+  "entradas_url": "https://www.joinnus.com/",
+  "entradas_texto": "Joinnus o boletería",
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/artes-escenicas/ana-en-el-tropico",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

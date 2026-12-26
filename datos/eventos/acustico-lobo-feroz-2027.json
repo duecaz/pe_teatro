@@ -1,0 +1,36 @@
+{
+  "id": "acustico-lobo-feroz-2027",
+  "titulo": "El acústico del Lobo Feroz",
+  "familia": "cuentacuentos",
+  "etiquetas": [
+    "teatro infantil",
+    "concierto"
+  ],
+  "quien": "Ayepotámono teatro",
+  "direccion_artistica": "Alexander Pacheco (dirección y dramaturgia)",
+  "descripcion": "Concierto teatral para niños con el Lobo Feroz y personajes invitados de los cuentos. Dura cerca de una hora; los niños pagan entrada.",
+  "elenco": [
+    "César Gálvez",
+    "Mario Soldevilla",
+    "Lizet Estrada"
+  ],
+  "desde": "2027-01-10",
+  "hasta": "2027-01-31",
+  "horario": "16:00",
+  "lugar": "cafae-se",
+  "precio_min": 35,
+  "publico": "ninos",
+  "entradas_url": "https://compra.teleticket.com.pe/evento/el-acustico-del-lobo-feroz-con-aire-acondicionado",
+  "entradas_texto": "Teleticket",
+  "fuentes": [
+    {
+      "url": "https://compra.teleticket.com.pe/evento/el-acustico-del-lobo-feroz-con-aire-acondicionado",
+      "medio": "Teleticket",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

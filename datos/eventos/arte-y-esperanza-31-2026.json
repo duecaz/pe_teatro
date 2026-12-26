@@ -6,7 +6,7 @@
     "exposición-venta",
     "pintura"
   ],
-  "descripcion": "Exposición-venta dedicada al legado de Hubert Lanssiers. Inauguración el 14 de diciembre a las 19:00; luego de 10:00 a 19:00, excepto feriados.",
+  "descripcion": "Exposición-venta dedicada al legado de Hubert Lanssiers: cerámica, joyería y cuero hechos por personas privadas de libertad, y la muestra de fotos «Memoria y dignidad humana». De 10:00 a 19:00, excepto feriados. (En Lima pone el cierre el 9 de enero y El Peruano el 10.)",
   "desde": "2026-12-14",
   "hasta": "2027-01-10",
   "funciones": [
@@ -16,6 +16,12 @@
   "lugar": "icpna-miraflores",
   "fuentes": [
     {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/arte-y-esperanza-el-legado-de-hubert-lanssiers",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    },
+    {
       "url": "https://elperuano.pe/noticia/310259-arte-y-esperanza-celebra-su-31a-edicion-con-homenaje-a-hubert-lanssiers",
       "medio": "El Peruano",
       "publicado": "2026-12-03",
@@ -23,7 +29,9 @@
     }
   ],
   "descubierto": "2026-12-17",
-  "verificado": "2026-12-17",
+  "verificado": "2026-12-26",
   "confianza": "prensa",
-  "exposicion": true
+  "exposicion": true,
+  "quien": "Asociación Dignidad Humana y Solidaridad",
+  "gratis": true
 }

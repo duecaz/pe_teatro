@@ -1,0 +1,29 @@
+{
+  "id": "manongo-mujica-plam-2026",
+  "titulo": "Cada color será sentido-tocado",
+  "familia": "artes",
+  "etiquetas": [
+    "antológica",
+    "arte sonoro"
+  ],
+  "quien": "Manongo Mujica",
+  "direccion_artistica": "Curaduría: Jorge Villacorta y Luis Alvarado",
+  "descripcion": "Antológica de Manongo Mujica, con la instalación «La huaca sonora».",
+  "desde": "2026-11-18",
+  "hasta": "2027-02-28",
+  "horario": "Martes a domingo, 11:00–21:00",
+  "exposicion": true,
+  "gratis": true,
+  "lugar": "plam",
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/cada-color-sera-sentido-tocado-de-manongo-mujica",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

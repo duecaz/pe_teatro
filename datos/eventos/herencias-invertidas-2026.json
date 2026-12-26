@@ -1,0 +1,35 @@
+{
+  "id": "herencias-invertidas-2026",
+  "titulo": "Herencias invertidas",
+  "familia": "artes",
+  "etiquetas": [
+    "colectiva"
+  ],
+  "direccion_artistica": "Curaduría: Verónica Muñoz-Nájar Luque",
+  "elenco": [
+    "Raúl Silva",
+    "Devon Meléndez",
+    "Fernando Nureña",
+    "Nina Silverberg",
+    "Gala Berger",
+    "Charlie Burtenshaw",
+    "Ivana de Vivanco"
+  ],
+  "desde": "2026-11-20",
+  "hasta": "2027-01-15",
+  "horario": "Martes a viernes 11:00–19:00; sábado 14:00–19:00",
+  "exposicion": true,
+  "gratis": true,
+  "lugar": "crisis-galeria",
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/herencias-invertidas-exposicion-colectiva",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

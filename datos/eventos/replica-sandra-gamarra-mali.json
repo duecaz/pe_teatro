@@ -10,9 +10,13 @@
   "descripcion": "Primera retrospectiva de la artista en el MALI: 72 obras desde 1997, organizada con el MASP de São Paulo. Curaduría en Lima: Florencia Portocarrero.",
   "direccion_artistica": "Curaduría: Florencia Portocarrero",
   "lugar": "mali",
-  "estado": "por_confirmar",
-  "nota_fechas": "Abierta a fines de 2026; fecha de cierre por confirmar.",
   "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/replica-de-sandra-gamarra-heshiki",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    },
     {
       "url": "https://peru21.pe/cultura/sandra-gamarra-heshiki-ser-artista-fue-permitirme-dudar/",
       "medio": "Perú21",
@@ -27,7 +31,12 @@
     }
   ],
   "descubierto": "2026-12-17",
-  "verificado": "2026-12-17",
+  "verificado": "2026-12-26",
   "confianza": "prensa",
-  "exposicion": true
+  "exposicion": true,
+  "desde": "2026-11-25",
+  "hasta": "2027-04-25",
+  "precio_min": 7.5,
+  "precio_max": 40,
+  "horario": "Martes a domingo 10:00–18:00 (sábado hasta 17:00)"
 }

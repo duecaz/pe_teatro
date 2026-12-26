@@ -1,0 +1,28 @@
+{
+  "id": "habitar-el-espacio-rocio-pozo-2026",
+  "titulo": "Habitar el espacio",
+  "familia": "artes",
+  "etiquetas": [
+    "pintura"
+  ],
+  "quien": "Rocío Pozo",
+  "direccion_artistica": "Curaduría: Martín Yépez",
+  "descripcion": "Exposición de Rocío Pozo dentro de Casa Garbo, un bar: se visita en su horario.",
+  "desde": "2026-11-25",
+  "hasta": "2027-01-30",
+  "horario": "Miércoles 18:00–1:00; jueves a sábado 18:00–3:00",
+  "exposicion": true,
+  "gratis": true,
+  "lugar": "casa-garbo",
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/habitar-el-espacio-de-rocio-pozo",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

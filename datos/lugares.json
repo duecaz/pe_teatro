@@ -16,14 +16,14 @@
   },
   "icpna-miraflores": {
     "nombre": "ICPNA Miraflores · Espacio Venancio Shinki",
-    "direccion": null,
+    "direccion": "Av. Angamos Oeste 120",
     "distrito": "Miraflores",
     "tipo": "centro cultural",
     "web": null
   },
   "mali": {
     "nombre": "MALI · Museo de Arte de Lima",
-    "direccion": "Parque de la Exposición",
+    "direccion": "Paseo Colón 125, Parque de la Exposición",
     "distrito": "Cercado de Lima",
     "tipo": "museo",
     "web": null
@@ -37,7 +37,7 @@
   },
   "teatro-nos-pucp": {
     "nombre": "Teatro NOS PUCP",
-    "direccion": null,
+    "direccion": "Av. Camino Real 1037",
     "distrito": "San Isidro",
     "tipo": "teatro",
     "web": null
@@ -69,5 +69,75 @@
     "distrito": "Cercado de Lima",
     "tipo": "centro cultural",
     "web": "https://www.casadelaliteratura.gob.pe/"
+  },
+  "mac-lima": {
+    "nombre": "MAC Lima · Museo de Arte Contemporáneo",
+    "direccion": "Av. Almirante Miguel Grau 1511",
+    "distrito": "Barranco",
+    "tipo": "museo",
+    "web": null
+  },
+  "galeria-livia-benavides": {
+    "nombre": "Galería Livia Benavides",
+    "direccion": "Malecón Pazos 252",
+    "distrito": "Barranco",
+    "tipo": "galería",
+    "web": null
+  },
+  "galeria-ccpucp": {
+    "nombre": "Galería del Centro Cultural PUCP",
+    "direccion": "Av. Camino Real 1075",
+    "distrito": "San Isidro",
+    "tipo": "galería",
+    "web": null
+  },
+  "mucen": {
+    "nombre": "MUCEN · Museo Central del BCRP",
+    "direccion": "Jr. Lampa 474",
+    "distrito": "Cercado de Lima",
+    "tipo": "museo",
+    "web": null
+  },
+  "crisis-galeria": {
+    "nombre": "Crisis Galería",
+    "direccion": "Jr. Alfonso Ugarte 260",
+    "distrito": "Barranco",
+    "tipo": "galería",
+    "web": null
+  },
+  "plam": {
+    "nombre": "Palacio de las Artes de Miraflores (PLAM)",
+    "direccion": "Av. Larco 400",
+    "distrito": "Miraflores",
+    "tipo": "centro cultural",
+    "web": null
+  },
+  "casa-garbo": {
+    "nombre": "Casa Garbo",
+    "direccion": "Calle Cantuarias 175",
+    "distrito": "Miraflores",
+    "tipo": "bar con galería",
+    "web": null
+  },
+  "teatro-la-plaza": {
+    "nombre": "Teatro La Plaza",
+    "direccion": "C. C. Larcomar",
+    "distrito": "Miraflores",
+    "tipo": "teatro",
+    "web": null
+  },
+  "cafae-se": {
+    "nombre": "Centro Cultural Cafae-se",
+    "direccion": "Av. Arequipa 2985",
+    "distrito": "San Isidro",
+    "tipo": "centro cultural",
+    "web": null
+  },
+  "galeria-oders": {
+    "nombre": "Galería Oders",
+    "direccion": "Jr. Domeyer 270",
+    "distrito": "Barranco",
+    "tipo": "galería",
+    "web": null
   }
 }

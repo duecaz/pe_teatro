@@ -1,0 +1,49 @@
+{
+  "id": "mac-digital-2026",
+  "titulo": "MAC Digital · Festival de Arte Digital",
+  "familia": "artes",
+  "etiquetas": [
+    "arte digital",
+    "festival"
+  ],
+  "quien": "MAC Lima",
+  "direccion_artistica": "Curaduría: Umberto Roncoroni",
+  "descripcion": "Primer festival de arte digital del MAC Lima, en dos etapas: hasta el 3 de enero y, con nuevos artistas, del 19 de enero al 7 de marzo. Martes a domingo de 10:00 a 19:00.",
+  "elenco": [
+    "Cristian Alarcón Ismodes",
+    "Analivia Cordeiro",
+    "Felipe Esparza",
+    "Álvaro Icaza",
+    "Verónica Luyo",
+    "Aureliano Lecca",
+    "Cristhian Ávila",
+    "Florencia S. M. Brück",
+    "Isaac Kerlow",
+    "Cristina Planas",
+    "Alan Poma"
+  ],
+  "desde": "2026-11-20",
+  "hasta": "2027-03-07",
+  "horario": "Martes a domingo, 10:00–19:00",
+  "exposicion": true,
+  "lugar": "mac-lima",
+  "precio_min": 8,
+  "precio_max": 20,
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/mac-digital-festival-de-arte-digital",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    },
+    {
+      "url": "https://caretas.pe/cultura/mac-lima-inaugura-su-primer-festival-de-arte-digital",
+      "medio": "Caretas",
+      "publicado": "2026-11-19",
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}

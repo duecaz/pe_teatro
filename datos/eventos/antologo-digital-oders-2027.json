@@ -1,0 +1,31 @@
+{
+  "id": "antologo-digital-oders-2027",
+  "titulo": "El Antólogo Digital",
+  "familia": "artes",
+  "etiquetas": [
+    "arte digital",
+    "colectiva"
+  ],
+  "descripcion": "Muestra colectiva dentro del festival MAC Digital.",
+  "elenco": [
+    "Daniela Cuenca",
+    "Berenice Díaz",
+    "Carlos Ngr Corvacho",
+    "Manika Post"
+  ],
+  "desde": "2027-01-14",
+  "hasta": "2027-01-30",
+  "exposicion": true,
+  "lugar": "galeria-oders",
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/mac-digital-festival-de-arte-digital",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26",
+  "confianza": "agenda"
+}
