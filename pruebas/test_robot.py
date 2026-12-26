@@ -128,7 +128,7 @@ class RobotCompleto(unittest.TestCase):
         self.assertEqual(r2.nuevos, [])
 
     def test_lo_que_ya_teniamos_suma_fuente(self):
-        url = "https://enlima.pe/agenda-cultural/exposicion/herencias-invertidas-exposicion-colectiva-0"
+        url = "https://enlima.pe/agenda-cultural/exposicion/herencias-invertidas-prueba-ficticia"
         pagina = PAGINA.replace("Hamlet de prueba", "Herencias Invertidas: exposición colectiva") \
             .replace("Artes Escénicas", "Exposición").replace("Teatro La Plaza", "Crisis Galeria") \
             .replace("Del 15.01.2027 al 28.02.2027", "Del 20.11.2026 al 15.01.2027")
