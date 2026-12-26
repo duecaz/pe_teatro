@@ -1,0 +1,51 @@
+name: Robot de la agenda
+# Cada 6 h lee las fuentes y propone lo nuevo en UN Pull Request (rama robot/propuestas). Aceptarlo = publicar
+# (dos.pe se rearma solo cada 6 h, o a mano: gh workflow run pages.yml -R duecaz/pe_apps).
+# Repo público: corre gratis en las máquinas de GitHub, no en el NUC.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: robot
+  cancel-in-progress: false
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Seguir sobre la propuesta abierta, si hay (así no se pierden los descartes hechos en el PR)
+        run: |
+          git config user.name "robot de la agenda"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin robot/propuestas >/dev/null; then
+            git fetch origin robot/propuestas
+            git checkout -B robot/propuestas FETCH_HEAD
+            git merge --no-edit origin/main
+          else
+            git checkout -B robot/propuestas
+          fi
+      - name: Correr el robot
+        run: python3 robot/robot.py --resumen "$RUNNER_TEMP/resumen.md"
+      - name: Pruebas (los datos propuestos tienen que armar el sitio)
+        run: python3 -m unittest discover -s pruebas
+      - name: Abrir o actualizar el Pull Request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A datos robot/visto.json
+          if git diff --cached --quiet; then echo "Nada nuevo."; exit 0; fi
+          git commit -q -m "Robot: propuestas del $(TZ=America/Lima date '+%d/%m/%Y %H:%M')"
+          git push -q origin robot/propuestas
+          if [ -z "$(gh pr list --head robot/propuestas --state open --json number -q '.[].number')" ]; then
+            gh pr create --head robot/propuestas --base main --title "Agenda: eventos propuestos por el robot" \
+              --body-file "$RUNNER_TEMP/resumen.md"
+          else
+            gh pr comment robot/propuestas --body-file "$RUNNER_TEMP/resumen.md"
+          fi

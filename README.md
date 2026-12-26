@@ -15,7 +15,9 @@ datos/lugares.json      los espacios (teatros, museos, centros culturales)
 datos/eventos/<id>.json un archivo por evento; el nombre del archivo es su id
 armar.py                valida los datos y genera el sitio estático (sólo Python estándar)
 sitio/                  estilos.css y teatro.js, se copian tal cual
-pruebas/                python -m unittest discover -s pruebas
+robot/                  el robot: robot.py (orquesta), enlima.py (adaptador), red.py (pedidos con cortesía),
+                        visto.json (cada url ya vista y qué se decidió)
+pruebas/                python -m unittest discover -s pruebas (páginas de prueba FICTICIAS en pruebas/fixtures)
 ```
 
 - **Sin build de Node, sin servidor, sin base de datos.** `armar.py` escribe HTML ya renderizado (sirve sin
@@ -40,6 +42,23 @@ pruebas/                python -m unittest discover -s pruebas
    `python -m http.server 8790 --directory vista` → http://127.0.0.1:8790/teatro/
 5. `python -m unittest discover -s pruebas`, commit y push.
 
+## El robot (fase 2)
+
+- `.github/workflows/robot.yml` corre **cada 6 h** (a los :17) en las máquinas de GitHub (gratis: el repo es público).
+- Fuente v1: **enlima.pe** (secciones teatro, exposiciones, niños, cine, conciertos, otros). Respeta su `robots.txt`
+  (Crawl-delay 10: espera 10 s entre pedidos), se presenta como `LimaCulturalBot/0.1 (+https://dos.pe/teatro/)`, sólo
+  abre https de los dominios de las fuentes y nunca una página que ya vio (`robot/visto.json`).
+- Decide la familia por la categoría y palabras clave; deja fuera stand-up, fiestas, rock/pop y lo ya pasado. La
+  descripción es sólo la primera oración de la fuente (un adelanto con enlace, no la nota).
+- Lo nuevo llega en **un** Pull Request, rama `robot/propuestas`, con la lista para revisar:
+  **aceptar el PR = publicar** (dos.pe se rearma solo cada 6 h, a los :47). **Descartar uno = borrar su archivo en el
+  PR** (su url ya queda en `visto.json` y no vuelve). Si un evento ya existía (mismo lugar, título parecido, fechas que se
+  cruzan) sólo se le suma la fuente.
+- Lugares nuevos: entran a `datos/lugares.json` con `"tipo": "por confirmar"`; revisa nombre y dirección en el PR.
+- Correr a mano: `gh workflow run robot.yml -R duecaz/pe_teatro`; en local, sobre una copia: `python robot/robot.py`.
+- Agregar otra fuente = otro adaptador como `enlima.py` (`LISTADOS`, `enlaces`, `leer`, `a_evento`) y su dominio en
+  `Cliente` dentro de `robot.py`.
+
 ## Publicar
 
 1. `git push` aquí (a `main`).
@@ -50,8 +69,10 @@ pruebas/                python -m unittest discover -s pruebas
 
 ## Fases
 
-1. ✅ Esqueleto: diseño, portada, explorar, evento, lugares, archivo, `.ics`, 12 eventos reales a mano (17/12/2026).
-2. Robot v1: cinco fuentes verificadas (JSON-LD/HTML), cola de revisión por Pull Request, cada 6 h.
+1. ✅ Esqueleto: diseño, portada, explorar, evento, lugares, archivo, `.ics`, 12 eventos reales a mano (17/12/2026);
+   22 con la cartelera de enero (26/12/2026).
+2. ◐ Robot v1 (26/12/2026): enlima.pe, revisión por Pull Request cada 6 h. Faltan más fuentes propias (teatros, MALI,
+   Casa de la Literatura…), idealmente cinco.
 3. Más fuentes, búsqueda de fuentes nuevas, IA con tope de costo.
 4. Mapa, suscripciones `.ics` por familia, Telegram semanal, formulario «publica tu evento».
 5. Dominio propio, quitar `noindex`.
