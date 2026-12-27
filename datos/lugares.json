@@ -300,5 +300,19 @@
     "coord_fuente": "OpenStreetMap",
     "coord_precision": "lugar",
     "coord_osm": "Alianza Francesa, 4595, Avenida Arequipa, Barboncito, Miraflores, Lima, Lima Metropolitana, Lima, 15046, Perú"
+  },
+  "casa-o-higgins": {
+    "nombre": "Casa O'Higgins",
+    "direccion": "Jr. De La Unión 554",
+    "distrito": "Cercado de Lima",
+    "tipo": "por confirmar",
+    "web": null,
+    "coordenadas": [
+      -12.047599,
+      -77.032551
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Casa O'Higgins, 554, Jirón de la Unión, Urbanización Cercado de Lima, Lima, Lima Metropolitana, Lima, 15001, Perú"
   }
 }

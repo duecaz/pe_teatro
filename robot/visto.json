@@ -7,12 +7,20 @@
     "fecha": "2026-12-26",
     "resultado": "fuera"
   },
+  "https://enlima.pe/agenda-cultural/conciertos/grito-exclamacon-en-lima": {
+    "fecha": "2026-12-27",
+    "resultado": "fuera"
+  },
   "https://enlima.pe/agenda-cultural/conciertos/jorge-drexler": {
     "fecha": "2026-12-26",
     "resultado": "fuera"
   },
   "https://enlima.pe/agenda-cultural/conciertos/jungle-enlima": {
     "fecha": "2026-12-26",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/khruangbin-en-lima": {
+    "fecha": "2026-12-27",
     "resultado": "fuera"
   },
   "https://enlima.pe/agenda-cultural/conciertos/slowdive-en-lima": {
@@ -34,5 +42,9 @@
   "https://enlima.pe/agenda-cultural/exposicion/playground-territorio-del-juego-exposicion-colectiva": {
     "fecha": "2026-12-26",
     "resultado": "playground-territorio-del-juego-exposicion-colectiva-2026"
+  },
+  "https://enlima.pe/agenda-cultural/exposicion/xxii-concurso-nacional-de-nacimientos-navidad-es-jesus": {
+    "fecha": "2026-12-27",
+    "resultado": "xxii-concurso-nacional-de-nacimientos-navidad-es-jesus-2026"
   }
 }
