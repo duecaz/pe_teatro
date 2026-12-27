@@ -42,6 +42,18 @@ pruebas/                python -m unittest discover -s pruebas (páginas de prue
    `python -m http.server 8790 --directory vista` → http://127.0.0.1:8790/teatro/
 5. `python -m unittest discover -s pruebas`, commit y push.
 
+## Direcciones y mapa
+
+- Cada lugar de `datos/lugares.json` tiene `direccion`, `distrito` y `coordenadas` [lat, lon]. Las pone
+  `python robot/ubicar.py` con Nominatim (OpenStreetMap): sólo a los lugares que no las tienen, 1 pedido por segundo y
+  10 como mucho por corrida, como piden sus reglas; el robot lo corre solo para los lugares nuevos.
+- `coord_precision`: `lugar` (OSM conoce el lugar), `numero` (acierta el número) o `calle` (sólo la calle: la web
+  dice «ubicación aproximada»). `coord_osm` es lo que encontró, para revisarlo. Para corregir un punto a mano:
+  cambiar `coordenadas` y poner `"coord_fuente": "manual"` y `"coord_precision": "lugar"`; no se vuelve a pisar.
+- La página de cada evento y de cada lugar muestra la dirección, un mapa de OSM y botones para llegar (Google Maps,
+  Waze, OSM). `/mapa/` reúne todos los lugares con algo en cartel (Leaflet 1.9.4 copiado en `sitio/leaflet/`,
+  sha256 de leaflet.js `20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=`, el que publica leafletjs.com).
+
 ## El robot (fase 2)
 
 - `.github/workflows/robot.yml` corre **cada 6 h** (a los :17) en las máquinas de GitHub (gratis: el repo es público).
@@ -74,5 +86,5 @@ pruebas/                python -m unittest discover -s pruebas (páginas de prue
 2. ◐ Robot v1 (26/12/2026): enlima.pe, revisión por Pull Request cada 6 h. Faltan más fuentes propias (teatros, MALI,
    Casa de la Literatura…), idealmente cinco.
 3. Más fuentes, búsqueda de fuentes nuevas, IA con tope de costo.
-4. Mapa, suscripciones `.ics` por familia, Telegram semanal, formulario «publica tu evento».
+4. ◐ Mapa (26/12/2026). Faltan: suscripciones `.ics` por familia, Telegram semanal, formulario «publica tu evento».
 5. Dominio propio, quitar `noindex`.
