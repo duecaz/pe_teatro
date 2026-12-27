@@ -139,5 +139,19 @@
     "distrito": "Barranco",
     "tipo": "galería",
     "web": null
+  },
+  "galeria-martin-yepez": {
+    "nombre": "Galería Martín Yepez",
+    "direccion": "Av. Nicolás de Piérola 934 Plaza San Martín",
+    "distrito": "Cercado de Lima",
+    "tipo": "por confirmar",
+    "web": null
+  },
+  "teatro-alianza-francesa": {
+    "nombre": "Teatro Alianza Francesa",
+    "direccion": "Av. Arequipa 4595",
+    "distrito": "Miraflores",
+    "tipo": "por confirmar",
+    "web": null
   }
 }
