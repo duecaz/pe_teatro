@@ -33,6 +33,8 @@ jobs:
           fi
       - name: Correr el robot
         run: python3 robot/robot.py --resumen "$RUNNER_TEMP/resumen.md"
+      - name: Ubicar en el mapa los lugares nuevos (OpenStreetMap, pocos pedidos)
+        run: python3 robot/ubicar.py --tope 10 | tee -a "$RUNNER_TEMP/resumen.md"
       - name: Pruebas (los datos propuestos tienen que armar el sitio)
         run: python3 -m unittest discover -s pruebas
       - name: Abrir o actualizar el Pull Request

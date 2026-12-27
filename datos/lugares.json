@@ -4,7 +4,14 @@
     "direccion": "Jr. Ica 377",
     "distrito": "Cercado de Lima",
     "tipo": "teatro",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.045693,
+      -77.035116
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Teatro Municipal de Lima, 400, Jirón Rufino Torrico, Urbanización Cercado de Lima, Lima, Lima Metropolitana, Lima, 15001, Perú"
   },
   "gran-teatro-nacional": {
     "nombre": "Gran Teatro Nacional",
@@ -12,132 +19,265 @@
     "distrito": "San Borja",
     "tipo": "teatro",
     "como_llegar": "Estación La Cultura de la Línea 1 del Metro",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.086627,
+      -77.003164
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Gran Teatro Nacional del Perú, 2225, Javier Prado Este, Jacaranda Etapa Dos, San Borja, Lima, Lima Metropolitana, Lima, 15041, Perú"
   },
   "icpna-miraflores": {
     "nombre": "ICPNA Miraflores · Espacio Venancio Shinki",
     "direccion": "Av. Angamos Oeste 120",
     "distrito": "Miraflores",
     "tipo": "centro cultural",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.113404,
+      -77.030378
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "ICPNA, 160, Avenida Angamos Oeste, Miraflores, Lima, Lima Metropolitana, Lima, 15074, Perú"
   },
   "mali": {
     "nombre": "MALI · Museo de Arte de Lima",
     "direccion": "Paseo Colón 125, Parque de la Exposición",
     "distrito": "Cercado de Lima",
     "tipo": "museo",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.060462,
+      -77.037004
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Museo de Arte de Lima, Avenida 9 de Diciembre, Lima, Lima Metropolitana, Lima, 15046, Perú"
   },
   "teatro-britanico": {
     "nombre": "Teatro Británico",
     "direccion": "Calle Bellavista 527",
     "distrito": "Miraflores",
     "tipo": "teatro",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.123335,
+      -77.033074
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Teatro Británico, 527, Calle Bellavista, Cocharcas, Miraflores, Lima, Lima Metropolitana, Lima, 15074, Perú"
   },
   "teatro-nos-pucp": {
     "nombre": "Teatro NOS PUCP",
     "direccion": "Av. Camino Real 1037",
     "distrito": "San Isidro",
     "tipo": "teatro",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.104283,
+      -77.038666
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "numero",
+    "coord_osm": "Centro de Idiomas de la Catolica, 1037, Avenida Camino Real, Santa Isabel, San Isidro, Lima, Lima Metropolitana, Lima, 15073, Perú"
   },
   "teatro-barranco": {
     "nombre": "Teatro Barranco",
     "direccion": "Av. Grau 701",
     "distrito": "Barranco",
     "tipo": "teatro",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.144231,
+      -77.022097
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "calle",
+    "coord_osm": "Teatro Escena 7, Avenida Almirante Miguel Grau, Barranco, Lima, Lima Metropolitana, Lima, 15063, Perú"
   },
   "teatro-ricardo-blume": {
     "nombre": "Teatro Ricardo Blume",
     "direccion": "Jr. Huiracocha 2160",
     "distrito": "Jesús María",
     "tipo": "teatro",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.080172,
+      -77.051022
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "calle",
+    "coord_osm": "Jirón Huiracocha, Oyague, Jesús María, Lima, Lima Metropolitana, Lima, 15072, Perú"
   },
   "feria-ricardo-palma": {
     "nombre": "Feria del Libro Ricardo Palma · Parque Kennedy",
     "direccion": "Parque John F. Kennedy",
     "distrito": "Miraflores",
     "tipo": "feria",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.121781,
+      -77.030422
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Parque John F. Kennedy, Surquillo Antiguo, Miraflores, Lima, Miraflores, Lima, Lima Metropolitana, Lima, Perú"
   },
   "casa-literatura": {
     "nombre": "Casa de la Literatura Peruana",
-    "direccion": null,
+    "direccion": "Jr. Áncash 207",
     "distrito": "Cercado de Lima",
     "tipo": "centro cultural",
-    "web": "https://www.casadelaliteratura.gob.pe/"
+    "web": "https://www.casadelaliteratura.gob.pe/",
+    "coordenadas": [
+      -12.044415,
+      -77.028755
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Casa de la Literatura Peruana, 207, Jirón Áncash, Urbanización Cercado de Lima, Lima, Lima Metropolitana, Lima, 15001, Perú"
   },
   "mac-lima": {
     "nombre": "MAC Lima · Museo de Arte Contemporáneo",
     "direccion": "Av. Almirante Miguel Grau 1511",
     "distrito": "Barranco",
     "tipo": "museo",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.13673,
+      -77.023274
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "numero",
+    "coord_osm": "Museo de Arte Contemporaneo de Lima, 1511, Avenida Almirante Miguel Grau, Barranco, Lima, Lima Metropolitana, Lima, 15063, Perú"
   },
   "galeria-livia-benavides": {
     "nombre": "Galería Livia Benavides",
     "direccion": "Malecón Pazos 252",
     "distrito": "Barranco",
     "tipo": "galería",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.144176,
+      -77.024587
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "calle",
+    "coord_osm": "Malecón Pazos, Barranco, Lima, Lima Metropolitana, Lima, 15063, Perú"
   },
   "galeria-ccpucp": {
     "nombre": "Galería del Centro Cultural PUCP",
     "direccion": "Av. Camino Real 1075",
     "distrito": "San Isidro",
     "tipo": "galería",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.105443,
+      -77.0388
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Centro Cultural PUCP, 1075, Avenida Camino Real, Santa Isabel, San Isidro, Lima, Lima Metropolitana, Lima, 15073, Perú"
   },
   "mucen": {
     "nombre": "MUCEN · Museo Central del BCRP",
     "direccion": "Jr. Lampa 474",
     "distrito": "Cercado de Lima",
     "tipo": "museo",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.048113,
+      -77.030143
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Museo Central, 474, Jirón Lampa, Urbanización Cercado de Lima, Lima, Lima Metropolitana, Lima, 15001, Perú"
   },
   "crisis-galeria": {
     "nombre": "Crisis Galería",
     "direccion": "Jr. Alfonso Ugarte 260",
     "distrito": "Barranco",
     "tipo": "galería",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.147078,
+      -77.022798
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "calle",
+    "coord_osm": "Jirón Alfonso Ugarte, Barranco, Lima, Lima Metropolitana, Lima, 15063, Perú"
   },
   "plam": {
     "nombre": "Palacio de las Artes de Miraflores (PLAM)",
     "direccion": "Av. Larco 400",
     "distrito": "Miraflores",
     "tipo": "centro cultural",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.121928,
+      -77.029268
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "numero",
+    "coord_osm": "400, Avenida José Larco, Cocharcas, Miraflores, Lima, Lima Metropolitana, Lima, 15074, Perú"
   },
   "casa-garbo": {
     "nombre": "Casa Garbo",
     "direccion": "Calle Cantuarias 175",
     "distrito": "Miraflores",
     "tipo": "bar con galería",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.121403,
+      -77.026593
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "calle",
+    "coord_osm": "Calle Cantuarias, Miraflores, Lima, Lima Metropolitana, Lima, 10574, Perú"
   },
   "teatro-la-plaza": {
     "nombre": "Teatro La Plaza",
-    "direccion": "C. C. Larcomar",
+    "direccion": "Malecón de la Reserva 610, C. C. Larcomar",
     "distrito": "Miraflores",
     "tipo": "teatro",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.131668,
+      -77.030929
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Teatro La Plaza, 610, Malecón de la Reserva, Armendáriz, Miraflores, Lima, Lima Metropolitana, Lima, 15074, Perú"
   },
   "cafae-se": {
     "nombre": "Centro Cultural Cafae-se",
     "direccion": "Av. Arequipa 2985",
     "distrito": "San Isidro",
     "tipo": "centro cultural",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.095199,
+      -77.032593
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "numero",
+    "coord_osm": "CAFAE-SE Centro Cultural \"José María Arguedas\", 2985, Avenida Arequipa, Chacarilla, San Isidro, Lima, Lima Metropolitana, Lima, 15073, Perú"
   },
   "galeria-oders": {
     "nombre": "Galería Oders",
     "direccion": "Jr. Domeyer 270",
     "distrito": "Barranco",
     "tipo": "galería",
-    "web": null
+    "web": null,
+    "coordenadas": [
+      -12.147879,
+      -77.022643
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "calle",
+    "coord_osm": "Jirón Domeyer, Barranco, Lima, Lima Metropolitana, Lima, 15063, Perú"
   }
 }

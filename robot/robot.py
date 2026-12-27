@@ -15,7 +15,6 @@ import argparse
 import json
 import re
 import sys
-import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -25,17 +24,13 @@ sys.path.insert(0, str(RAIZ / "robot"))
 import armar  # noqa: E402
 import enlima  # noqa: E402
 from red import Cliente, Prohibido  # noqa: E402
+from robot_clave import clave  # noqa: E402
 
 VISTO = RAIZ / "robot/visto.json"
 
 
 def hoy_lima() -> str:
     return (datetime.now(timezone.utc) - timedelta(hours=5)).date().isoformat()
-
-
-def clave(texto: str) -> str:
-    t = unicodedata.normalize("NFD", texto or "").encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
 def _leer_json(ruta: Path, defecto):

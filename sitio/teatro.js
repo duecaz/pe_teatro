@@ -155,8 +155,57 @@
     art.querySelector('.aviso-pasado').hidden = !pasado(e);
   }
 
+  // ── mapa: un punto por lugar, del color de lo que tiene en cartel ──
+  function mapa() {
+    const caja = document.getElementById('mapa');
+    const fuente = document.getElementById('datos-mapa');
+    if (!caja || !fuente || !window.L) return;
+    const d = JSON.parse(fuente.textContent);
+    const color = fam => {
+      const p = document.createElement('i');
+      p.className = 'f-' + fam; p.hidden = true; document.body.append(p);
+      const c = getComputedStyle(p).getPropertyValue('--c').trim(); p.remove();
+      return c || '#7a1f2b';
+    };
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const porLugar = {};
+    for (const e of d.eventos) if (!pasado(e)) (porLugar[e.lugar] = porLugar[e.lugar] || []).push(e);
+
+    const m = L.map(caja, { scrollWheelZoom: false }).setView([-12.09, -77.03], 12);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    }).addTo(m);
+    const capaCartel = L.layerGroup().addTo(m), capaResto = L.layerGroup();
+    for (const [id, l] of Object.entries(d.lugares)) {
+      const evs = porLugar[id] || [];
+      const punto = L.circleMarker(l.coordenadas, {
+        radius: evs.length ? 9 : 6, weight: 2, color: '#fffcf5',
+        fillColor: evs.length ? color(evs[0].familia) : '#8a8172', fillOpacity: evs.length ? 0.95 : 0.7,
+      });
+      const lista = evs.map(e => `<li><a href="${d.base}evento/${e.id}/">${esc(e.titulo)}</a><br><small>${esc(e.rango)}</small></li>`).join('');
+      const llegar = `https://www.google.com/maps/dir/?api=1&destination=${l.coordenadas.join(',')}`;
+      punto.bindPopup(
+        `<div class="popup"><strong><a href="${d.base}lugar/${id}/">${esc(l.nombre)}</a></strong><br>${esc(l.direccion)}` +
+        (l.aprox ? '<br><em>Ubicación aproximada</em>' : '') +
+        (lista ? `<ul>${lista}</ul>` : '<p>Nada en cartel ahora.</p>') +
+        `<a href="${llegar}" target="_blank" rel="noopener">Cómo llegar →</a></div>`);
+      punto.bindTooltip(esc(l.nombre));
+      (evs.length ? capaCartel : capaResto).addLayer(punto);
+    }
+    const encuadrar = () => {
+      const capas = [capaCartel, ...(m.hasLayer(capaResto) ? [capaResto] : [])].flatMap(c => c.getLayers());
+      if (capas.length) m.fitBounds(L.featureGroup(capas).getBounds().pad(0.15), { maxZoom: 15 });
+    };
+    document.getElementById('mapa-todos').addEventListener('change', ev => {
+      ev.target.checked ? capaResto.addTo(m) : m.removeLayer(capaResto);
+      encuadrar();
+    });
+    encuadrar();
+  }
+
   portada();
   filtrable();
   detalle();
+  mapa();
   pintarGuardados();
 })();

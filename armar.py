@@ -224,6 +224,9 @@ def json_ld(e: dict, lugar: dict, url: str) -> dict:
                                  "addressLocality": lugar["distrito"], "addressRegion": "Lima",
                                  "addressCountry": "PE"}},
     }
+    if lugar.get("coordenadas"):
+        d["location"]["geo"] = {"@type": "GeoCoordinates", "latitude": lugar["coordenadas"][0],
+                                "longitude": lugar["coordenadas"][1]}
     if inicio:
         d["startDate"] = inicio + ("-05:00" if "T" in inicio else "")
     if e.get("hasta"):
@@ -268,7 +271,7 @@ def pagina(base: str, titulo: str, cuerpo: str, descripcion: str = LEMA, extra_h
   <div class="envoltura cabecera-fila">
     <a class="marca" href="{base}"><span class="marca-nombre">{NOMBRE}</span><span class="marca-lema">{LEMA}</span></a>
     <nav class="menu" aria-label="Secciones">
-      {nav("", "Inicio", "inicio")}{nav("explorar/", "Explorar", "explorar")}{nav("lugares/", "Lugares", "lugares")}{nav("archivo/", "Archivo", "archivo")}
+      {nav("", "Inicio", "inicio")}{nav("explorar/", "Explorar", "explorar")}{nav("lugares/", "Lugares", "lugares")}{nav("mapa/", "Mapa", "mapa")}{nav("archivo/", "Archivo", "archivo")}
       <button class="tema" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Claro / oscuro">◐</button>
     </nav>
   </div>
@@ -374,6 +377,43 @@ def explorar(base, eventos, lugares) -> str:
 """
 
 
+def direccion_de(lugar: dict) -> str:
+    return ", ".join(x for x in (lugar.get("direccion"), lugar["distrito"]) if x)
+
+
+def ubicacion(lugar: dict) -> str:
+    """La dirección, un mapa de OpenStreetMap y los enlaces para llegar (Google Maps, Waze, OSM)."""
+    direccion = direccion_de(lugar)
+    como = f'<p class="u-como">{h(lugar["como_llegar"])}</p>' if lugar.get("como_llegar") else ""
+    if not lugar.get("coordenadas"):
+        g = "https://www.google.com/maps/search/?api=1&query=" + quote(f"{lugar['nombre']}, {direccion}, Lima")
+        return (f'<section class="ubicacion"><h2>Ubicación</h2><p class="u-direccion">{h(direccion)}</p>{como}'
+                f'<p class="u-enlaces"><a class="boton" href="{g}" rel="noopener" target="_blank">Buscar en Google Maps</a></p>'
+                f'<p class="u-aviso">Todavía no tenemos este lugar en el mapa.</p></section>')
+    lat, lon = lugar["coordenadas"]
+    d = 0.0035
+    caja = f"{lon - d:.6f},{lat - d * .75:.6f},{lon + d:.6f},{lat + d * .75:.6f}"
+    embed = f"https://www.openstreetmap.org/export/embed.html?bbox={caja}&layer=mapnik&marker={lat},{lon}"
+    exacta = lugar.get("coord_precision") in ("lugar", "numero")
+    destino = quote(f"{lugar['nombre']}, {direccion}, Lima") if exacta else f"{lat},{lon}"
+    enlaces = [
+        ("Cómo llegar (Google Maps)", f"https://www.google.com/maps/dir/?api=1&destination={destino}", "principal"),
+        ("Waze", f"https://waze.com/ul?ll={lat},{lon}&navigate=yes", ""),
+        ("OpenStreetMap", f"https://www.openstreetmap.org/?mlat={lat}&mlon={lon}#map=18/{lat}/{lon}", ""),
+    ]
+    botones = "".join(f'<a class="boton {c}" href="{h(u)}" rel="noopener" target="_blank">{n}</a>' for n, u, c in enlaces)
+    aviso = "" if exacta else ('<p class="u-aviso">Ubicación aproximada: el mapa conoce la calle, no el número. '
+                               'Guíate por la dirección.</p>')
+    return f"""<section class="ubicacion">
+  <h2>Ubicación</h2>
+  <p class="u-direccion"><strong>{h(lugar['nombre'])}</strong><br>{h(direccion)}</p>{como}
+  <iframe class="u-mapa" title="Mapa: {h(lugar['nombre'])}" src="{h(embed)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  {aviso}
+  <p class="u-enlaces">{botones}</p>
+  <p class="u-credito">Mapa © colaboradores de <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a></p>
+</section>"""
+
+
 def detalle(base, sitio, e, lugar) -> tuple[str, str]:
     url = f"{sitio}{base}evento/{e['id']}/"
     filas = []
@@ -390,11 +430,8 @@ def detalle(base, sitio, e, lugar) -> tuple[str, str]:
         lista = "".join(f'<li data-funcion="{fn}">{h(funcion_larga(fn))}</li>' for fn in e["funciones"])
         fila("Funciones", f'<ul class="funciones">{lista}</ul>')
     fila("Horario", h(e.get("horario") or ""))
-    direccion = ", ".join(x for x in (lugar.get("direccion"), lugar["distrito"]) if x)
-    mapa = "https://www.google.com/maps/search/?api=1&query=" + quote(f"{lugar['nombre']}, {direccion}, Lima")
-    fila("Dónde", f'<a href="{base}lugar/{e["lugar"]}/">{h(lugar["nombre"])}</a><br>{h(direccion)}'
-                  f' · <a href="{mapa}" rel="noopener" target="_blank">Cómo llegar</a>'
-                  + (f"<br><small>{h(lugar['como_llegar'])}</small>" if lugar.get("como_llegar") else ""))
+    fila("Dónde", f'<a href="{base}lugar/{e["lugar"]}/">{h(lugar["nombre"])}</a><br>{h(direccion_de(lugar))}'
+                  ' · <a href="#ubicacion">Ver en el mapa</a>')
     fila("Precio", h(precio(e)))
     fila("Público", {"ninos": "Niños", "familiar": "Toda la familia", "adultos": ""}.get(e.get("publico", "adultos")))
 
@@ -429,6 +466,7 @@ def detalle(base, sitio, e, lugar) -> tuple[str, str]:
       {f'<p class="d-descripcion">{h(e["descripcion"])}</p>' if e.get("descripcion") else ""}
       <dl class="ficha">{''.join(filas)}</dl>
       <div class="acciones">{''.join(botones)}</div>
+      <div id="ubicacion">{ubicacion(lugar)}</div>
     </div>
     <aside class="fuentes">
       <h2>Fuentes</h2>
@@ -444,12 +482,13 @@ def detalle(base, sitio, e, lugar) -> tuple[str, str]:
 
 def pagina_lugar(base, lid, lugar, eventos, lugares) -> str:
     propios = sorted([e for e in eventos if e["lugar"] == lid], key=orden)
-    datos = ", ".join(x for x in (lugar.get("direccion"), lugar["distrito"]) if x)
     web = f' · <a href="{h(lugar["web"])}" rel="noopener" target="_blank">Sitio oficial</a>' if lugar.get("web") else ""
     return f"""
 <p class="t-familia">{h(lugar['tipo'].capitalize())}</p>
 <h1 class="titulo-pagina">{h(lugar['nombre'])}</h1>
-<p class="entradilla">{h(datos)}{web}</p>
+<p class="entradilla">{h(direccion_de(lugar))}{web}</p>
+<div class="lugar-ubicacion">{ubicacion(lugar)}</div>
+<h2 class="subtitulo">En cartel</h2>
 {rejilla(base, propios, lugares, "rejilla filtrable solo-vigentes")}
 <p class="vacio" hidden>Ahora no tenemos nada en cartel aquí. Lo anterior está en el <a href="{base}archivo/">archivo</a>.</p>
 """
@@ -464,6 +503,39 @@ def pagina_lugares(base, lugares, eventos) -> str:
         f'<span>{h(l["distrito"])} · {cuenta.get(lid, 0)} en la agenda</span></li>'
         for lid, l in sorted(lugares.items(), key=lambda kv: kv[1]["nombre"]))
     return f'<h1 class="titulo-pagina">Lugares</h1><ul class="lista-lugares">{filas}</ul>'
+
+
+def datos_mapa(base, eventos, lugares) -> dict:
+    """Lo que necesita el mapa: lugares con coordenadas y sus eventos (las fechas, para decidir en el navegador)."""
+    con = {lid: l for lid, l in lugares.items() if l.get("coordenadas")}
+    return {
+        "base": base,
+        "lugares": {lid: {"nombre": l["nombre"], "direccion": direccion_de(l), "coordenadas": l["coordenadas"],
+                          "aprox": l.get("coord_precision") not in ("lugar", "numero")} for lid, l in con.items()},
+        "eventos": [{"id": e["id"], "titulo": e["titulo"], "familia": e["familia"], "lugar": e["lugar"],
+                     "rango": rango(e), "desde": e.get("desde") or "", "hasta": e.get("hasta") or e.get("desde") or "",
+                     "funciones": [f[:10] for f in e.get("funciones", [])], "permanente": bool(e.get("permanente")),
+                     "sinFecha": not e.get("desde") and not e.get("permanente")}
+                    for e in sorted(eventos, key=orden) if e["lugar"] in con],
+    }
+
+
+def pagina_mapa(base, eventos, lugares) -> str:
+    datos = json.dumps(datos_mapa(base, eventos, lugares), ensure_ascii=False).replace("</", "<\\/")
+    sin = [l["nombre"] for l in lugares.values() if not l.get("coordenadas")]
+    aviso = f'<p class="u-aviso">Sin ubicar todavía: {h(", ".join(sin))}.</p>' if sin else ""
+    familias = "".join(f'<span class="leyenda f-{k}"><i></i>{v}</span>' for k, v in FAMILIAS.items())
+    return f"""
+<h1 class="titulo-pagina">Mapa cultural</h1>
+<p class="entradilla">Los lugares con algo en cartel. Toca un punto para ver qué hay y cómo llegar.</p>
+<label class="caja-mapa"><input type="checkbox" id="mapa-todos"> Mostrar también los lugares sin nada en cartel ahora</label>
+<div id="mapa" class="mapa-grande" role="region" aria-label="Mapa de lugares culturales de Lima">
+  <noscript><p>El mapa necesita JavaScript. La lista de lugares está en <a href="{base}lugares/">Lugares</a>.</p></noscript>
+</div>
+<p class="leyendas">{familias}</p>
+{aviso}
+<script type="application/json" id="datos-mapa">{datos}</script>
+"""
 
 
 def archivo(base, eventos, lugares) -> str:
@@ -488,13 +560,20 @@ def armar(salida: Path, base: str = "/teatro/", sitio: str = "https://dos.pe", r
         shutil.rmtree(salida)
     salida.mkdir(parents=True)
     for estatico in (raiz / "sitio").iterdir():
-        shutil.copy2(estatico, salida / estatico.name)
+        if estatico.is_dir():
+            shutil.copytree(estatico, salida / estatico.name)
+        else:
+            shutil.copy2(estatico, salida / estatico.name)
 
     escribir(salida / "index.html", pagina(base, f"{NOMBRE} · {LEMA}", portada(base, eventos, lugares), activa="inicio"))
     escribir(salida / "explorar/index.html",
              pagina(base, f"Explorar · {NOMBRE}", explorar(base, eventos, lugares), activa="explorar"))
     escribir(salida / "lugares/index.html",
              pagina(base, f"Lugares · {NOMBRE}", pagina_lugares(base, lugares, eventos), activa="lugares"))
+    leaflet = (f'<link rel="stylesheet" href="{base}leaflet/leaflet.css">'
+               f'<script src="{base}leaflet/leaflet.js" defer></script>')
+    escribir(salida / "mapa/index.html",
+             pagina(base, f"Mapa · {NOMBRE}", pagina_mapa(base, eventos, lugares), extra_head=leaflet, activa="mapa"))
     escribir(salida / "archivo/index.html",
              pagina(base, f"Archivo · {NOMBRE}", archivo(base, eventos, lugares), activa="archivo"))
     for e in eventos:
