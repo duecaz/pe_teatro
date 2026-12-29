@@ -1,6 +1,6 @@
 name: Robot de la agenda
 # Cada 6 h lee las fuentes y propone lo nuevo en UN Pull Request (rama robot/propuestas). Aceptarlo = publicar
-# (dos.pe se rearma solo cada 6 h, o a mano: gh workflow run pages.yml -R duecaz/pe_apps).
+# (dos.pe se rearma solo cada 6 h, o a mano: gh workflow run pages.yml -R duecaz/pe_dos).
 # Repo público: corre gratis en las máquinas de GitHub, no en el NUC.
 on:
   schedule:
