@@ -1,0 +1,23 @@
+{
+  "id": "playground-territorio-del-juego-exposicion-colectiva-2026",
+  "titulo": "PLAYGROUND - Territorio del juego, exposición colectiva",
+  "familia": "artes",
+  "desde": "2026-12-12",
+  "hasta": "2026-12-26",
+  "descripcion": "PLAYGROUND es una exposición colectiva de arte contemporáneo que invita a reflexionar sobre el juego como una experiencia que no termina con la adultez, sino que permanece en nuestra memoria y forma parte de nuestra…",
+  "horario": "2:00 pm",
+  "gratis": true,
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/playground-territorio-del-juego-exposicion-colectiva",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "confianza": "agenda",
+  "exposicion": true,
+  "lugar": "galeria-martin-yepez",
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26"
+}

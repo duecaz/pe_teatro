@@ -1,0 +1,50 @@
+{
+  "https://enlima.pe/agenda-cultural/artes-escenicas/la-voz-humana": {
+    "fecha": "2026-12-26",
+    "resultado": "la-voz-humana-2027"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/festival-domino": {
+    "fecha": "2026-12-26",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/grito-exclamacon-en-lima": {
+    "fecha": "2026-12-27",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/jorge-drexler": {
+    "fecha": "2026-12-26",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/jungle-enlima": {
+    "fecha": "2026-12-26",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/khruangbin-en-lima": {
+    "fecha": "2026-12-27",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/slowdive-en-lima": {
+    "fecha": "2026-12-26",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/conciertos/wild-nothing-en-lima": {
+    "fecha": "2026-12-26",
+    "resultado": "fuera"
+  },
+  "https://enlima.pe/agenda-cultural/exposicion/el-arte-de-mirarnos": {
+    "fecha": "2026-12-26",
+    "resultado": "el-arte-de-mirarnos-2026"
+  },
+  "https://enlima.pe/agenda-cultural/exposicion/herencias-invertidas-exposicion-colectiva-0": {
+    "fecha": "2026-12-26",
+    "resultado": "repetido:herencias-invertidas-2026"
+  },
+  "https://enlima.pe/agenda-cultural/exposicion/playground-territorio-del-juego-exposicion-colectiva": {
+    "fecha": "2026-12-26",
+    "resultado": "playground-territorio-del-juego-exposicion-colectiva-2026"
+  },
+  "https://enlima.pe/agenda-cultural/exposicion/xxii-concurso-nacional-de-nacimientos-navidad-es-jesus": {
+    "fecha": "2026-12-27",
+    "resultado": "xxii-concurso-nacional-de-nacimientos-navidad-es-jesus-2026"
+  }
+}

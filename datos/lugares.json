@@ -279,5 +279,40 @@
     "coord_fuente": "OpenStreetMap",
     "coord_precision": "calle",
     "coord_osm": "Jirón Domeyer, Barranco, Lima, Lima Metropolitana, Lima, 15063, Perú"
+  },
+  "galeria-martin-yepez": {
+    "nombre": "Galería Martín Yepez",
+    "direccion": "Av. Nicolás de Piérola 934 Plaza San Martín",
+    "distrito": "Cercado de Lima",
+    "tipo": "galería",
+    "web": null
+  },
+  "teatro-alianza-francesa": {
+    "nombre": "Teatro Alianza Francesa",
+    "direccion": "Av. Arequipa 4595",
+    "distrito": "Miraflores",
+    "tipo": "teatro",
+    "web": null,
+    "coordenadas": [
+      -12.111266,
+      -77.029665
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Alianza Francesa, 4595, Avenida Arequipa, Barboncito, Miraflores, Lima, Lima Metropolitana, Lima, 15046, Perú"
+  },
+  "casa-o-higgins": {
+    "nombre": "Casa O'Higgins",
+    "direccion": "Jr. De La Unión 554",
+    "distrito": "Cercado de Lima",
+    "tipo": "por confirmar",
+    "web": null,
+    "coordenadas": [
+      -12.047599,
+      -77.032551
+    ],
+    "coord_fuente": "OpenStreetMap",
+    "coord_precision": "lugar",
+    "coord_osm": "Casa O'Higgins, 554, Jirón de la Unión, Urbanización Cercado de Lima, Lima, Lima Metropolitana, Lima, 15001, Perú"
   }
 }

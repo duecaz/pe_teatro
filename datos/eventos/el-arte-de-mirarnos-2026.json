@@ -1,0 +1,23 @@
+{
+  "id": "el-arte-de-mirarnos-2026",
+  "titulo": "El arte de mirarnos",
+  "familia": "artes",
+  "desde": "2026-11-05",
+  "hasta": "2026-12-28",
+  "descripcion": "La Alianza Francesa de Lima presenta una exposición que reúne fotografías de archivo y trabajos de una nueva generación de fotógrafos peruanos de moda.",
+  "horario": "10:00 am",
+  "gratis": true,
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/exposicion/el-arte-de-mirarnos",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "confianza": "agenda",
+  "exposicion": true,
+  "lugar": "teatro-alianza-francesa",
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26"
+}

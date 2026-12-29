@@ -1,0 +1,23 @@
+{
+  "id": "la-voz-humana-2027",
+  "titulo": "La voz humana",
+  "familia": "teatro",
+  "desde": "2027-02-04",
+  "hasta": "2027-02-27",
+  "descripcion": "La voz humana ( La voix humaine ) se configura como un largo monólogo para un solo personaje femenino, escrito por Jean Cocteau , centrado en la última conversación telefónica de ella con su expareja.",
+  "horario": "8:00 pm",
+  "precio_min": 30,
+  "precio_max": 45,
+  "fuentes": [
+    {
+      "url": "https://enlima.pe/agenda-cultural/artes-escenicas/la-voz-humana",
+      "medio": "En Lima",
+      "publicado": null,
+      "visto": "2026-12-26"
+    }
+  ],
+  "confianza": "agenda",
+  "lugar": "teatro-alianza-francesa",
+  "descubierto": "2026-12-26",
+  "verificado": "2026-12-26"
+}
